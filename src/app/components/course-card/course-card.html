@@ -1,0 +1,14 @@
+<div class="course-card">
+  <div class="course-image">
+    <img [src]="course.courseImage" [alt]="course.title" class="img-fluid">
+  </div>
+  <div class="course-details">
+    <h5 class="course-title">{{ course.title }}</h5>
+    <p class="course-description">{{ course.description }}</p>
+    <p class="course-lecturer"><strong>{{ course.lecturer }}</strong></p>
+    <div class="course-footer">
+      <span class="course-duration">{{ course.duration }}นาที</span>
+      <button class="btn btn-primary btn-sm">รายละเอียด</button>
+    </div>
+  </div>
+</div>
